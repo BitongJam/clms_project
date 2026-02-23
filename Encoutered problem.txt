@@ -1,0 +1,9 @@
+Expected Output
+	-ADMIN
+		*must not accept class scheddule with the same faculty, same time with the different computer laboratory.
+		*must accept time schedule from the endpoint of the existed schedule ex. existedSched= 9:00-10:00 newSched=10:00-11:00
+New Problem 2021-06-09
+-problem occured when the admin will have a class schedule.. when he or she taps it will become substitute mode.
+. it must login as class.
+
+-check the student module when loging in it will prompt a message dialog "exist"; SOLVE

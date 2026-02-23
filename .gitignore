@@ -1,0 +1,64 @@
+# Visual Studio / Visual C# .NET GitIgnore
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.log
+*.tlog
+*.lastbuildstate
+
+# Visual Studio temporary files
+*.vs/
+.vscode/
+TestResults/
+_ReSharper*/
+
+# NuGet packages
+*.nupkg
+packages/
+# If using PackageReference, don't ignore the global packages folder:
+# %userprofile%\.nuget\packages
+
+# Visual Studio Code settings
+.vscode/*
+
+# Rider IDE files
+.idea/
+*.sln.iml
+
+# Others
+*.cache
+*.pdb
+*.exe
+*.dll
+*.idb
+*.ipch
+*.aps
+*.pch
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.ipdb
+*.class
+*.manifest
+*.exp
+*.lib
+
+# Backup and temp files
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Publish outputs
+Publish/
+*.publish.xml

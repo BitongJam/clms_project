@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30413.136
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "clms v2 Beta 06-16-20", "clms v1 05-03-20\clms v2 Beta 06-16-20.csproj", "{237B9E69-0AF2-4BA1-B50E-D63A1F183F12}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{237B9E69-0AF2-4BA1-B50E-D63A1F183F12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{237B9E69-0AF2-4BA1-B50E-D63A1F183F12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{237B9E69-0AF2-4BA1-B50E-D63A1F183F12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{237B9E69-0AF2-4BA1-B50E-D63A1F183F12}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8D7F3A06-FDA1-4B2B-8C62-D766FD94C2E2}
+	EndGlobalSection
+EndGlobal

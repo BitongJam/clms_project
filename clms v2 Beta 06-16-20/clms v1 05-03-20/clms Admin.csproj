@@ -1,0 +1,461 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{237B9E69-0AF2-4BA1-B50E-D63A1F183F12}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>clms_v1_05_03_20</RootNamespace>
+    <AssemblyName>clms v1 05-03-20</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>0</WarningLevel>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AxShockwaveFlashObjects, Version=1.0.0.0, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="BouncyCastle.Crypto, Version=1.8.3.0, Culture=neutral, PublicKeyToken=0e99375e54769942">
+      <HintPath>..\..\packages\BouncyCastle.1.8.3.1\lib\BouncyCastle.Crypto.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Google.Protobuf, Version=3.6.1.0, Culture=neutral, PublicKeyToken=a7d26565bac4d604, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Google.Protobuf.3.6.1\lib\net45\Google.Protobuf.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4, Version=1.1.11.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\K4os.Compression.LZ4.1.1.11\lib\net46\K4os.Compression.LZ4.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Compression.LZ4.Streams, Version=1.1.11.0, Culture=neutral, PublicKeyToken=2186fa9121ef231d, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\K4os.Compression.LZ4.Streams.1.1.11\lib\net46\K4os.Compression.LZ4.Streams.dll</HintPath>
+    </Reference>
+    <Reference Include="K4os.Hash.xxHash, Version=1.0.6.0, Culture=neutral, PublicKeyToken=32cd54395057cec3, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\K4os.Hash.xxHash.1.0.6\lib\net46\K4os.Hash.xxHash.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Office.Interop.Excel.15.0.4795.1000\lib\net20\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="MySql.Data, Version=8.0.21.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\MySql.Data.8.0.21\lib\net452\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data.Entity.EF6, Version=6.9.12.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL" />
+    <Reference Include="MySqlBackup, Version=2.3.3.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\MySqlBackup.NET.2.3.3.1\lib\net452\MySqlBackup.dll</HintPath>
+    </Reference>
+    <Reference Include="Renci.SshNet, Version=2016.1.0.0, Culture=neutral, PublicKeyToken=1cee9f8bde3db106, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\SSH.NET.2016.1.0\lib\net40\Renci.SshNet.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Buffers.4.5.0\lib\netstandard2.0\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Memory.4.5.3\lib\netstandard2.0\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Numerics.Vectors.4.4.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.5.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Runtime.CompilerServices.Unsafe.4.6.0\lib\netstandard2.0\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Ubiety.Dns.Core, Version=2.2.1.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\MySql.Data.8.0.21\lib\net452\Ubiety.Dns.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Zstandard.Net, Version=1.1.7.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\MySql.Data.8.0.21\lib\net452\Zstandard.Net.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ChildForm_adminAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChildForm_adminAccount.Designer.cs">
+      <DependentUpon>ChildForm_adminAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CrystalReport\AttendanceReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AttendanceReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport\Form_crystalReportViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CrystalReport\Form_crystalReportViewer.Designer.cs">
+      <DependentUpon>Form_crystalReportViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CrystalReport\reservationUsage.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>reservationUsage.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport\weeklyLaboratoryUtilizationReport.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>weeklyLaboratoryUtilizationReport.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CrystalReport\workstationMonitoring.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>workstationMonitoring.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Form_addAdminAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_addAdminAccount.Designer.cs">
+      <DependentUpon>Form_addAdminAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_AddClassSchedule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_AddClassSchedule.Designer.cs">
+      <DependentUpon>Form_AddClassSchedule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_AddComputerLaboratory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_AddComputerLaboratory.Designer.cs">
+      <DependentUpon>Form_AddComputerLaboratory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_AddDepartment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_AddDepartment.Designer.cs">
+      <DependentUpon>Form_AddDepartment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_addMeetingSchedule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_addMeetingSchedule.Designer.cs">
+      <DependentUpon>Form_addMeetingSchedule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_AdminAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_AdminAccount.Designer.cs">
+      <DependentUpon>Form_AdminAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_BackupAndRecovery.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_BackupAndRecovery.Designer.cs">
+      <DependentUpon>Form_BackupAndRecovery.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ComputerLaboratoryManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ComputerLaboratoryManagement.Designer.cs">
+      <DependentUpon>Form_ComputerLaboratoryManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ComputerLaboratoryReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ComputerLaboratoryReports.Designer.cs">
+      <DependentUpon>Form_ComputerLaboratoryReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_Home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_Home.Designer.cs">
+      <DependentUpon>Form_Home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_login.Designer.cs">
+      <DependentUpon>Form_login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_main.Designer.cs">
+      <DependentUpon>Form_main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form_AddFacultyAccounts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form_AddFacultyAccounts.Designer.cs">
+      <DependentUpon>form_AddFacultyAccounts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form_classSchedule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form_classSchedule.Designer.cs">
+      <DependentUpon>form_classSchedule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form_facultyAccounts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form_facultyAccounts.Designer.cs">
+      <DependentUpon>form_facultyAccounts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ManualReporting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ManualReporting.Designer.cs">
+      <DependentUpon>Form_ManualReporting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form_meetingSchedule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form_meetingSchedule.Designer.cs">
+      <DependentUpon>form_meetingSchedule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_override.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_override.Designer.cs">
+      <DependentUpon>Form_override.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form_reports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form_reports.Designer.cs">
+      <DependentUpon>form_reports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form_Logs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form_Logs.Designer.cs">
+      <DependentUpon>form_Logs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_StationRegistration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_StationRegistration.Designer.cs">
+      <DependentUpon>Form_StationRegistration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form_studentsAccounts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form_studentsAccounts.Designer.cs">
+      <DependentUpon>form_studentsAccounts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyClass\ArduinoRFID.cs" />
+    <Compile Include="MyClass\Class_FormBackgroundMain.cs" />
+    <Compile Include="MyClass\Class_FormDisable.cs" />
+    <Compile Include="MyClass\dbClass_admin.cs" />
+    <Compile Include="MyClass\ChangeChildForm.cs" />
+    <Compile Include="MyClass\EncryptData.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="reconfigureConnectionString\Form_reconfigureConnectionStr.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="reconfigureConnectionString\Form_reconfigureConnectionStr.Designer.cs">
+      <DependentUpon>Form_reconfigureConnectionStr.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl_AdminMngPwd.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl_AdminMngPwd.Designer.cs">
+      <DependentUpon>UserControl_AdminMngPwd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControl_AdminPerInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl_AdminPerInfo.Designer.cs">
+      <DependentUpon>UserControl_AdminPerInfo.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ChildForm_adminAccount.resx">
+      <DependentUpon>ChildForm_adminAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport\AttendanceReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>AttendanceReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport\Form_crystalReportViewer.resx">
+      <DependentUpon>Form_crystalReportViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport\reservationUsage.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>reservationUsage.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport\weeklyLaboratoryUtilizationReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>weeklyLaboratoryUtilizationReport.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CrystalReport\workstationMonitoring.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>workstationMonitoring.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_addAdminAccount.resx">
+      <DependentUpon>Form_addAdminAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_AddClassSchedule.resx">
+      <DependentUpon>Form_AddClassSchedule.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_AddComputerLaboratory.resx">
+      <DependentUpon>Form_AddComputerLaboratory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_AddDepartment.resx">
+      <DependentUpon>Form_AddDepartment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_addMeetingSchedule.resx">
+      <DependentUpon>Form_addMeetingSchedule.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_AdminAccount.resx">
+      <DependentUpon>Form_AdminAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_BackupAndRecovery.resx">
+      <DependentUpon>Form_BackupAndRecovery.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ComputerLaboratoryManagement.resx">
+      <DependentUpon>Form_ComputerLaboratoryManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ComputerLaboratoryReports.resx">
+      <DependentUpon>Form_ComputerLaboratoryReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_Home.resx">
+      <DependentUpon>Form_Home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_login.resx">
+      <DependentUpon>Form_login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_main.resx">
+      <DependentUpon>Form_main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form_AddFacultyAccounts.resx">
+      <DependentUpon>form_AddFacultyAccounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form_classSchedule.resx">
+      <DependentUpon>form_classSchedule.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form_facultyAccounts.resx">
+      <DependentUpon>form_facultyAccounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ManualReporting.resx">
+      <DependentUpon>Form_ManualReporting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form_meetingSchedule.resx">
+      <DependentUpon>form_meetingSchedule.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_override.resx">
+      <DependentUpon>Form_override.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form_reports.resx">
+      <DependentUpon>form_reports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form_Logs.resx">
+      <DependentUpon>form_Logs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_StationRegistration.resx">
+      <DependentUpon>Form_StationRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form_studentsAccounts.resx">
+      <DependentUpon>form_studentsAccounts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="reconfigureConnectionString\Form_reconfigureConnectionStr.resx">
+      <DependentUpon>Form_reconfigureConnectionStr.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl_AdminMngPwd.resx">
+      <DependentUpon>UserControl_AdminMngPwd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControl_AdminPerInfo.resx">
+      <DependentUpon>UserControl_AdminPerInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye 20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye cancel 20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\addRed1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\addWhite1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\browse %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\browse %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\import %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\import.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rfid1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rfid1x.gif" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

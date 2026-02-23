@@ -1,0 +1,155 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F1BE1927-B8D9-4438-A98E-44616252ECDA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>clms_Faculty_System</RootNamespace>
+    <AssemblyName>clms Faculty System</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form_AddStudents.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_AddStudents.Designer.cs">
+      <DependentUpon>Form_AddStudents.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_attendance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_attendance.Designer.cs">
+      <DependentUpon>Form_attendance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_CustomMessageBoxAddStudent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_CustomMessageBoxAddStudent.Designer.cs">
+      <DependentUpon>Form_CustomMessageBoxAddStudent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_dashboard.Designer.cs">
+      <DependentUpon>Form_dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_ImportAddStudent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_ImportAddStudent.Designer.cs">
+      <DependentUpon>Form_ImportAddStudent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form_main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form_main.Designer.cs">
+      <DependentUpon>form_main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="form_screenlock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="form_screenlock.Designer.cs">
+      <DependentUpon>form_screenlock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_studentlist.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_studentlist.Designer.cs">
+      <DependentUpon>Form_studentlist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyClasses\ChangeChildForm.cs" />
+    <Compile Include="MyClasses\submenu.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form_AddStudents.resx">
+      <DependentUpon>Form_AddStudents.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_attendance.resx">
+      <DependentUpon>Form_attendance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_CustomMessageBoxAddStudent.resx">
+      <DependentUpon>Form_CustomMessageBoxAddStudent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_dashboard.resx">
+      <DependentUpon>Form_dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_ImportAddStudent.resx">
+      <DependentUpon>Form_ImportAddStudent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form_main.resx">
+      <DependentUpon>form_main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="form_screenlock.resx">
+      <DependentUpon>form_screenlock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_studentlist.resx">
+      <DependentUpon>Form_studentlist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
